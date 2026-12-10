@@ -1,4 +1,5 @@
 # Computational workflow for bioorthogonal [4+2] cycloaddition screeni
+[![DOI](https://zenodo.org/badge/github/1236540402.svg)](https://doi.org/10.5281/zenodo.21348835)
 
 This repository contains notebooks, helper code, and selected data tables for the computational workflow described in the accompanying manuscript.
 
